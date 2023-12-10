@@ -1,1 +1,1 @@
-Welcome to the joywonderful.github.io wiki!
+[主页——关于这个仓库](https://github.com/JoyWonderful/joywonderful.github.io/wiki/%E4%B8%BB%E9%A1%B5-%E2%80%94%E2%80%94-%E5%85%B3%E4%BA%8E%E8%BF%99%E4%B8%AA%E4%BB%93%E5%BA%93)
